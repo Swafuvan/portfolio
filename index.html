@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="./css/style.css"></head><body>
 <title>Full Stack Portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -283,32 +283,6 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
   </footer>
 </div>
 
-<script>
-(function () {
-  var clock = document.getElementById("clock");
-  function tick() {
-    try {
-      var t = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date());
-      clock.textContent = t + " IST";
-    } catch (e) {}
-  }
-  tick();
-  setInterval(tick, 30000);
-
-  var btn = document.getElementById("copy");
-  var note = document.getElementById("copied");
-  var email = document.getElementById("email");
-  btn.addEventListener("click", function () {
-    function selectText() {
-      var r = document.createRange(); r.selectNodeContents(email);
-      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-      note.textContent = "Selected";
-    }
-    try {
-      navigator.clipboard.writeText(email.textContent).then(function () { note.textContent = "Copied"; }, selectText);
-    } catch (e) { selectText(); }
-  });
-})();
-</script>
+<script src="./js/script.js"></script>
 
 </body></html>
